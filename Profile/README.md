@@ -1,201 +1,169 @@
-
 <div align="center">
-
-<img src="./assets/galaxy-header.svg" width="100%" alt="Galáxia Carroll Studios" />
-
-<br/>
-
-<img src="./assets/carroll-name-banner.svg" width="80%" alt="Carroll Studios" />
-
-<sub>✦ Startup fictícia • Projeto de Programação Orientada a Objetos ✦</sub>
+  <img src="./assets/galaxy-header.svg" width="100%" alt="Céu de galáxia animado com planeta de anel e estrelas" />
+  <br/>
+  <img src="./assets/carroll-name-banner.svg" width="80%" alt="Carroll Studios" />
+  <sub>✦ Startup fictícia • Projeto de Programação Orientada a Objetos ✦</sub>
 
 <br/><br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=400&size=16&duration=2400&pause=1200&color=C4B5FD&center=true&vCenter=true&width=620&height=30&lines=Bem-vindo+ao+nosso+universo;IFCE+Maranguape;Uma+constela%C3%A7%C3%A3o+de+projetos+em+%C3%B3rbita" alt="Frases sobre a equipe" />
-
-<br/><br/>
-
-<a href="https://github.com/CarrollStudios/00-carroll-studios-integrador">
-<img src="https://img.shields.io/badge/REPOSIT%C3%93RIO%20INTEGRADOR-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="Repositório Integrador" />
-</a>
-
 </div>
 
-<br/>
+<img src="./assets/star-divider-1.svg" width="100%" alt="" />
 
-<div align="center">
+<div align="center"><img src="https://img.shields.io/badge/🪐_Sobre%20a%20Carroll%20Studios-8B5CF6?style=for-the-badge&logoColor=white" alt="Sobre a Carroll Studios" /></div>
 
-<img src="https://img.shields.io/badge/🪐_SOBRE%20N%C3%93S-8B5CF6?style=for-the-badge" alt="Sobre nós" />
-
-</div>
-
-A **Carroll Studios** é uma startup fictícia criada por estudantes de **Informática do IFCE Maranguape**, para a disciplina de **Programação Orientada a Objetos**. Nossa equipe reúne criatividade, tecnologia e colaboração para transformar ideias em experiências digitais, desenvolvendo projetos que representam nossa evolução e aprendizado.
-
-<br/>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/✦_NOSSA%20ESS%C3%8ANCIA-6D28D9?style=for-the-badge" alt="Nossa essência" />
-
-</div>
-
-<table border="0" width="100%">
-<tr>
-<td align="center" width="33%" valign="top">
-
-<img src="https://img.shields.io/badge/🎯-8B5CF6?style=for-the-badge" alt="Missão" />
-
-**Missão**
-
-<sub>Transformar ideias em experiências digitais criativas e únicas.</sub>
-
-</td>
-<td align="center" width="33%" valign="top">
-
-<img src="https://img.shields.io/badge/🔭-6D28D9?style=for-the-badge" alt="Visão" />
-
-**Visão**
-
-<sub>Ser reconhecida pela criatividade e inovação na tecnologia.</sub>
-
-</td>
-<td align="center" width="33%" valign="top">
-
-<img src="https://img.shields.io/badge/💜-EC4899?style=for-the-badge" alt="Valores" />
-
-**Valores**
-
-<sub>Criatividade • Inovação • União • Qualidade • Aprendizado</sub>
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<div align="center">
+A Carroll Studios nasceu como a startup fictícia da nossa equipe, estudantes de Informática do IFCE Maranguape, criada para a disciplina de Programação Orientada a Objetos. Assim como uma constelação, cada projeto é um ponto de luz que se conecta aos demais, formando o mapa da nossa jornada como desenvolvedoras. Aqui reunimos planejamento, organização de equipe e evolução técnica dos nossos projetos — do design ao código, sempre em conjunto.
 
 <img src="./assets/star-divider-2.svg" width="100%" alt="" />
 
-<img src="https://img.shields.io/badge/🌌_NOSSA%20CONSTELA%C3%87%C3%83O%20DE%20PROJETOS-6D28D9?style=for-the-badge" alt="Projetos" />
+<div align="center"><img src="https://img.shields.io/badge/🎯_Nossa%20Miss%C3%A3o-8B5CF6?style=for-the-badge&logoColor=white" alt="Nossa Missão" /></div>
 
-<sub>Três projetos, diferentes desafios e uma mesma jornada de aprendizado.</sub>
+> Transformar ideias em experiências digitais criativas e únicas, explorando a tecnologia para criar projetos que surpreendam e inspirem.
+
+<br/>
+
+<div align="center"><img src="https://img.shields.io/badge/🔭_Nossa%20Vis%C3%A3o-6D28D9?style=for-the-badge&logoColor=white" alt="Nossa Visão" /></div>
+
+> Tornar-se uma referência em criatividade e tecnologia, reconhecida por transformar ideias em experiências digitais inovadoras e marcantes.
+
+<br/>
+
+<div align="center"><img src="https://img.shields.io/badge/✦_Nossos%20Valores-EC4899?style=for-the-badge&logoColor=white" alt="Nossos Valores" /></div>
+
+<div align="center">
+
+✨ Criatividade &nbsp;•&nbsp;
+💡 Inovação &nbsp;•&nbsp;
+🤝 Trabalho em equipe &nbsp;•&nbsp;
+💻 Tecnologia &nbsp;•&nbsp;
+🌟 Originalidade &nbsp;•&nbsp;
+📚 Aprendizado &nbsp;•&nbsp;
+🎯 Qualidade
 
 </div>
 
-<table border="0" width="100%" cellspacing="8" cellpadding="8">
+<img src="./assets/star-divider-3.svg" width="100%" alt="" />
+
+<div align="center"><img src="https://img.shields.io/badge/🌌_Nossa%20constela%C3%A7%C3%A3o%20de%20projetos-6D28D9?style=for-the-badge&logoColor=white" alt="Nossa constelação de projetos" /></div>
+
+<table border="0" cellspacing="0" cellpadding="0">
 <tr>
-<td align="center" width="33%" valign="top">
+<td width="33%" align="center">
 
-### 🗂️ Agenda de Contatos
+🗂️ <b>Agenda de Contatos</b>
 
-<sub>Organização de contatos e favoritos apresentados em forma de constelação.</sub>
+Um app para organizar contatos, com os favoritos exibidos em forma de constelação.
 
-<br/><br/>
+🚧 Em desenvolvimento
 
-<a href="https://github.com/CarrollStudios/02-agenda-contatos">
-<img src="https://img.shields.io/badge/ACESSAR%20PROJETO-1A1730?style=flat-square&logo=github&logoColor=E9E4FF" alt="Agenda de Contatos" />
-</a>
+<a href="https://github.com/CarrollStudios/02-agenda-contatos"><img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-1A1730?style=flat-square&logo=github&logoColor=E9E4FF" alt="Repositório da Agenda de Contatos" /></a>
 
 </td>
-<td align="center" width="33%" valign="top">
+<td width="33%" align="center">
 
-### 🚀 Professor Rogério
+🚀 <b>Professor Rogério Fora de Órbita</b>
 
-<sub>Jogo educativo em que Zoe enfrenta puzzles espaciais para reconstruir sua nave e voltar à Terra.</sub>
+Um jogo educativo: a nave se quebra no espaço e é preciso reconstruí-la resolvendo puzzles.
 
-<br/><br/>
+🚧 Em desenvolvimento
 
-<a href="https://github.com/CarrollStudios/03-professor-rogerio-fora-de-orbita">
-<img src="https://img.shields.io/badge/ACESSAR%20PROJETO-1A1730?style=flat-square&logo=github&logoColor=E9E4FF" alt="Professor Rogério" />
-</a>
+<a href="https://github.com/CarrollStudios/03-professor-rogerio-fora-de-orbita"><img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-1A1730?style=flat-square&logo=github&logoColor=E9E4FF" alt="Repositório do Jogo Professor Rogério Fora de Órbita" /></a>
 
 </td>
-<td align="center" width="33%" valign="top">
+<td width="33%" align="center">
 
-### 🔐 Sistema de Login
+🔐 <b>Sistema de Login</b>
 
-<sub>Aplicação de autenticação de usuários, desenvolvida como projeto da equipe.</sub>
+Um sistema de autenticação para cadastro e acesso de usuários.
 
-<br/><br/>
-
-<a href="https://github.com/CarrollStudios/01-sistema-login">
-<img src="https://img.shields.io/badge/ACESSAR%20PROJETO-1A1730?style=flat-square&logo=github&logoColor=E9E4FF" alt="Sistema de Login" />
-</a>
+<a href="https://github.com/CarrollStudios/01-sistema-login"><img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-1A1730?style=flat-square&logo=github&logoColor=E9E4FF" alt="Repositório do Sistema de Login" /></a>
 
 </td>
 </tr>
 </table>
 
+<img src="./assets/star-divider-1.svg" width="100%" alt="" />
+
+<div align="center"><img src="https://img.shields.io/badge/📖_A%20hist%C3%B3ria%20do%20jogo-8B5CF6?style=for-the-badge&logoColor=white" alt="A história do jogo" /></div>
+
+<div align="center"><b>🚀 Professor Rogério Fora de Órbita</b></div>
+
 <br/>
+
+> Zoe é uma aluna como outra qualquer, chegando para mais uma aula de POO. Mas ela comete o pecado número um do laboratório: **deixa a porta aberta**. O professor Rogério, que odeia isso com todas as forças, perde a paciência e decide mandá-la para o espaço. Literalmente.
+>
+> Do nada, uma nave surge na sala e puxa Zoe como um ímã, levando-a direto para o espaço sideral. Não demora para a nave colidir com um meteoro e se despedaçar, perdendo todas as suas peças. Por sorte, Zoe estava de capacete de oxigênio e sobreviveu.
+>
+> Agora, para voltar à Terra, ela precisa recuperar as peças da nave resolvendo puzzles, fase após fase.
+
+<br/>
+
+<div align="center"><img src="https://img.shields.io/badge/🕹️_Como%20jogar-6D28D9?style=for-the-badge&logoColor=white" alt="Como jogar" /></div>
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/🚀_PROFESSOR%20ROG%C3%89RIO-8B5CF6?style=for-the-badge" alt="Professor Rogério" />
+🧩 **3 fases** de puzzles &nbsp;•&nbsp;
+🔧 **2 peças** da nave recuperadas por fase
 
-<br/><br/>
+🫧 Cada erro **consome oxigênio** &nbsp;•&nbsp;
+💀 Oxigênio zerado? **Game over**
 
-<sub>✦ UMA AVENTURA FORA DE ÓRBITA ✦</sub>
+👽 Na **fase 3**, um ETzinho amigo aparece e dá até **2 dicas** para ajudar Zoe
+
+🌍 Com todas as peças reunidas, a nave se reconstrói e Zoe **volta para a Terra**
 
 </div>
 
-Durante uma aula de POO, Zoe é enviada ao espaço pelo professor Rogério após deixar a porta do laboratório aberta. Depois de colidir com um meteoro, sua nave perde todas as peças. Agora, ela precisa superar três fases e resolver puzzles para reconstruí-la e voltar à Terra. Com a ajuda de um ET e seu oxigênio limitado, cada desafio é essencial para completar a missão!
+<img src="./assets/star-divider-3.svg" width="100%" alt="" />
 
-<br/>
+<div align="center"><img src="https://img.shields.io/badge/👩‍🚀_Integrantes-EC4899?style=for-the-badge&logoColor=white" alt="Integrantes" /></div>
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/👩‍🚀_NOSSA%20EQUIPE-EC4899?style=for-the-badge" alt="Nossa equipe" />
-
-<br/><br/>
-
-<table border="0" cellspacing="0" cellpadding="5">
+<table border="0" cellspacing="0" cellpadding="0">
 <tr>
-<td align="center" width="20%">
-<img src="https://github.com/giosampp.png?s=144" width="76" height="76" alt="Giovanna Sampaio" /><br/>
-**Giovanna Sampaio**<br/>
+<td align="center" width="130">
+<img src="https://github.com/giosampp.png?s=144" width="72" height="72" style="border-radius:50%;object-fit:cover;" alt="Giovanna Sampaio" /><br/>
+<b>Giovanna Sampaio</b><br/>
 <sub>Design & Front-end</sub><br/>
-<a href="https://github.com/giosampp"><img src="https://img.shields.io/badge/GitHub-1A1730?style=flat-square&logo=github&logoColor=E9E4FF" alt="GitHub" /></a>
+<a href="https://github.com/giosampp"><img src="https://img.shields.io/badge/GitHub-1A1730?style=flat-square&logo=github&logoColor=E9E4FF" width="90" alt="GitHub de Giovanna Sampaio" /></a>
 </td>
-<td align="center" width="20%">
-<img src="https://github.com/hadassamicaele.png?s=144" width="76" height="76" alt="Hadassa Micaele" /><br/>
-**Hadassa Micaele**<br/>
+<td align="center" width="24" valign="middle"><img src="./assets/galaxy-ribbon-v2.svg" width="20" height="140" alt="" /></td>
+<td align="center" width="130">
+<img src="https://github.com/hadassamicaele.png?s=144" width="72" height="72" style="border-radius:50%;object-fit:cover;" alt="Hadassa Micaele" /><br/>
+<b>Hadassa Micaele</b><br/>
 <sub>Banco de Dados</sub><br/>
-<a href="https://github.com/hadassamicaele"><img src="https://img.shields.io/badge/GitHub-1A1730?style=flat-square&logo=github&logoColor=E9E4FF" alt="GitHub" /></a>
+<a href="https://github.com/hadassamicaele"><img src="https://img.shields.io/badge/GitHub-1A1730?style=flat-square&logo=github&logoColor=E9E4FF" width="90" alt="GitHub de Hadassa Micaele" /></a>
 </td>
-<td align="center" width="20%">
-<img src="https://github.com/IsabellyStack.png?s=144" width="76" height="76" alt="Isabelly Gomes" /><br/>
-**Isabelly Gomes**<br/>
+<td align="center" width="24" valign="middle"><img src="./assets/galaxy-ribbon-v2.svg" width="20" height="140" alt="" /></td>
+<td align="center" width="130">
+<img src="https://github.com/IsabellyStack.png?s=144" width="72" height="72" style="border-radius:50%;object-fit:cover;" alt="Isabelly Gomes" /><br/>
+<b>Isabelly Gomes</b><br/>
 <sub>Backend</sub><br/>
-<a href="https://github.com/IsabellyStack"><img src="https://img.shields.io/badge/GitHub-1A1730?style=flat-square&logo=github&logoColor=E9E4FF" alt="GitHub" /></a>
+<a href="https://github.com/IsabellyStack"><img src="https://img.shields.io/badge/GitHub-1A1730?style=flat-square&logo=github&logoColor=E9E4FF" width="90" alt="GitHub de Isabelly Gomes" /></a>
 </td>
-<td align="center" width="20%">
-<img src="https://github.com/juliacastro13.png?s=144" width="76" height="76" alt="Julia" /><br/>
-**Julia**<br/>
+<td align="center" width="24" valign="middle"><img src="./assets/galaxy-ribbon-v2.svg" width="20" height="140" alt="" /></td>
+<td align="center" width="130">
+<img src="https://github.com/juliacastro13.png?s=144" width="72" height="72" style="border-radius:50%;object-fit:cover;" alt="Julia" /><br/>
+<b>Julia</b><br/>
 <sub>Front-end</sub><br/>
-<a href="https://github.com/juliacastro13"><img src="https://img.shields.io/badge/GitHub-1A1730?style=flat-square&logo=github&logoColor=E9E4FF" alt="GitHub" /></a>
+<a href="https://github.com/juliacastro13"><img src="https://img.shields.io/badge/GitHub-1A1730?style=flat-square&logo=github&logoColor=E9E4FF" width="90" alt="GitHub de Julia" /></a>
 </td>
-<td align="center" width="20%">
-<img src="https://github.com/yasmimdomingos-png.png?s=144" width="76" height="76" alt="Yasmin" /><br/>
-**Yasmin**<br/>
+<td align="center" width="24" valign="middle"><img src="./assets/galaxy-ribbon-v2.svg" width="20" height="140" alt="" /></td>
+<td align="center" width="130">
+<img src="https://github.com/yasmimdomingos-png.png?s=144" width="72" height="72" style="border-radius:50%;object-fit:cover;" alt="Yasmin" /><br/>
+<b>Yasmin</b><br/>
 <sub>Backend</sub><br/>
-<a href="https://github.com/yasmimdomingos-png"><img src="https://img.shields.io/badge/GitHub-1A1730?style=flat-square&logo=github&logoColor=E9E4FF" alt="GitHub" /></a>
+<a href="https://github.com/yasmimdomingos-png"><img src="https://img.shields.io/badge/GitHub-1A1730?style=flat-square&logo=github&logoColor=E9E4FF" width="90" alt="GitHub de Yasmin" /></a>
 </td>
 </tr>
 </table>
 
 <br/>
 
-<sub>✦ Criando, aprendendo e construindo nossa própria constelação. ✦</sub>
-
+<div align="center">
+<a href="https://github.com/CarrollStudios/00-carroll-studios-integrador"><img src="https://img.shields.io/badge/🌠_Reposit%C3%B3rio%20integrador-6D28D9?style=flat-square&logo=github&logoColor=E9E4FF" alt="Repositório integrador da Carroll Studios" /></a>
 <br/><br/>
-
-<a href="https://github.com/CarrollStudios/00-carroll-studios-integrador">
-<img src="https://img.shields.io/badge/EXPLORE%20A%20CARROLL%20STUDIOS-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="Explore a Carroll Studios" />
-</a>
-
+<sub>✦ Carroll Studios ✦</sub>
 <br/><br/>
-
 <img src="./assets/galaxy-footer.svg" width="100%" alt="Céu de galáxia encerrando o perfil" />
-
 </div>
