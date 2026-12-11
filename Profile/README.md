@@ -2,11 +2,10 @@
   <img src="./assets/galaxy-header.svg" width="100%" alt="Céu de galáxia animado com planeta de anel e estrelas" />
   <br/>
   <img src="./assets/carroll-name-banner.svg" width="80%" alt="Carroll Studios" />
+  <br/>
   <sub>✦ Startup fictícia • Projeto de Programação Orientada a Objetos ✦</sub>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=400&size=16&duration=2400&pause=1200&color=C4B5FD&center=true&vCenter=true&width=620&height=30&lines=Bem-vindo+ao+nosso+universo;IFCE+Maranguape;Uma+constela%C3%A7%C3%A3o+de+projetos+em+%C3%B3rbita" alt="Frases sobre a equipe" />
+  <br/><br/>
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=400&size=16&duration=2400&pause=1200&color=C4B5FD&center=true&vCenter=true&width=620&height=30&lines=Bem-vindo+ao+nosso+universo;IFCE+Maranguape;Uma+constela%C3%A7%C3%A3o+de+projetos+em+%C3%B3rbita" alt="Frases sobre a equipe" />
 </div>
 
 <img src="./assets/star-divider-1.svg" width="100%" alt="" />
@@ -47,31 +46,27 @@ A Carroll Studios nasceu como a startup fictícia da nossa equipe, estudantes de
 
 <div align="center"><img src="https://img.shields.io/badge/🌌_Nossa%20constela%C3%A7%C3%A3o%20de%20projetos-6D28D9?style=for-the-badge&logoColor=white" alt="Nossa constelação de projetos" /></div>
 
-<table border="0" cellspacing="0" cellpadding="0">
+<table align="center" width="100%" border="0" cellspacing="0" cellpadding="0">
 <tr>
-<td width="33%" align="center">
+<td width="33%" align="center" valign="top">
 
 🗂️ <b>Agenda de Contatos</b>
 
 Um app para organizar contatos, com os favoritos exibidos em forma de constelação.
 
-🚧 Em desenvolvimento
-
 <a href="https://github.com/CarrollStudios/02-agenda-contatos"><img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-1A1730?style=flat-square&logo=github&logoColor=E9E4FF" alt="Repositório da Agenda de Contatos" /></a>
 
 </td>
-<td width="33%" align="center">
+<td width="33%" align="center" valign="top">
 
 🚀 <b>Professor Rogério Fora de Órbita</b>
 
 Um jogo educativo: a nave se quebra no espaço e é preciso reconstruí-la resolvendo puzzles.
 
-🚧 Em desenvolvimento
-
 <a href="https://github.com/CarrollStudios/03-professor-rogerio-fora-de-orbita"><img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-1A1730?style=flat-square&logo=github&logoColor=E9E4FF" alt="Repositório do Jogo Professor Rogério Fora de Órbita" /></a>
 
 </td>
-<td width="33%" align="center">
+<td width="33%" align="center" valign="top">
 
 🔐 <b>Sistema de Login</b>
 
@@ -111,50 +106,44 @@ Um sistema de autenticação para cadastro e acesso de usuários.
 
 👽 Na **fase 3**, um ETzinho amigo aparece e dá até **2 dicas** para ajudar Zoe
 
-🌍 Com todas as peças reunidas, a nave se reconstrói e Zoe **volta para a Terra**
-
 </div>
 
 <img src="./assets/star-divider-3.svg" width="100%" alt="" />
 
 <div align="center"><img src="https://img.shields.io/badge/👩‍🚀_Integrantes-EC4899?style=for-the-badge&logoColor=white" alt="Integrantes" /></div>
 
-<table border="0" cellspacing="0" cellpadding="0">
+<table align="center" border="0" cellspacing="0" cellpadding="0">
 <tr>
-<td align="center" width="130">
-<img src="https://github.com/giosampp.png?s=144" width="72" height="72" style="border-radius:50%;object-fit:cover;" alt="Giovanna Sampaio" /><br/>
-<b>Giovanna Sampaio</b><br/>
-<sub>Design & Front-end</sub><br/>
-<a href="https://github.com/giosampp"><img src="https://img.shields.io/badge/GitHub-1A1730?style=flat-square&logo=github&logoColor=E9E4FF" width="90" alt="GitHub de Giovanna Sampaio" /></a>
-</td>
-<td align="center" width="24" valign="middle"><img src="./assets/galaxy-ribbon-v2.svg" width="20" height="140" alt="" /></td>
-<td align="center" width="130">
-<img src="https://github.com/hadassamicaele.png?s=144" width="72" height="72" style="border-radius:50%;object-fit:cover;" alt="Hadassa Micaele" /><br/>
-<b>Hadassa Micaele</b><br/>
-<sub>Banco de Dados</sub><br/>
-<a href="https://github.com/hadassamicaele"><img src="https://img.shields.io/badge/GitHub-1A1730?style=flat-square&logo=github&logoColor=E9E4FF" width="90" alt="GitHub de Hadassa Micaele" /></a>
-</td>
-<td align="center" width="24" valign="middle"><img src="./assets/galaxy-ribbon-v2.svg" width="20" height="140" alt="" /></td>
-<td align="center" width="130">
-<img src="https://github.com/IsabellyStack.png?s=144" width="72" height="72" style="border-radius:50%;object-fit:cover;" alt="Isabelly Gomes" /><br/>
-<b>Isabelly Gomes</b><br/>
-<sub>Backend</sub><br/>
-<a href="https://github.com/IsabellyStack"><img src="https://img.shields.io/badge/GitHub-1A1730?style=flat-square&logo=github&logoColor=E9E4FF" width="90" alt="GitHub de Isabelly Gomes" /></a>
-</td>
-<td align="center" width="24" valign="middle"><img src="./assets/galaxy-ribbon-v2.svg" width="20" height="140" alt="" /></td>
-<td align="center" width="130">
-<img src="https://github.com/juliacastro13.png?s=144" width="72" height="72" style="border-radius:50%;object-fit:cover;" alt="Julia" /><br/>
-<b>Julia</b><br/>
-<sub>Front-end</sub><br/>
-<a href="https://github.com/juliacastro13"><img src="https://img.shields.io/badge/GitHub-1A1730?style=flat-square&logo=github&logoColor=E9E4FF" width="90" alt="GitHub de Julia" /></a>
-</td>
-<td align="center" width="24" valign="middle"><img src="./assets/galaxy-ribbon-v2.svg" width="20" height="140" alt="" /></td>
-<td align="center" width="130">
-<img src="https://github.com/yasmimdomingos-png.png?s=144" width="72" height="72" style="border-radius:50%;object-fit:cover;" alt="Yasmin" /><br/>
-<b>Yasmin</b><br/>
-<sub>Backend</sub><br/>
-<a href="https://github.com/yasmimdomingos-png"><img src="https://img.shields.io/badge/GitHub-1A1730?style=flat-square&logo=github&logoColor=E9E4FF" width="90" alt="GitHub de Yasmin" /></a>
-</td>
+<td align="center" valign="bottom" width="130"><img src="https://github.com/giosampp.png?s=144" width="72" height="72" style="border-radius:50%;object-fit:cover;" alt="Giovanna Sampaio" /></td>
+<td rowspan="4" align="center" width="24" valign="middle"><img src="./assets/galaxy-ribbon-v2.svg" width="20" height="140" alt="" /></td>
+<td align="center" valign="bottom" width="130"><img src="https://github.com/hadassamicaele.png?s=144" width="72" height="72" style="border-radius:50%;object-fit:cover;" alt="Hadassa Micaele" /></td>
+<td rowspan="4" align="center" width="24" valign="middle"><img src="./assets/galaxy-ribbon-v2.svg" width="20" height="140" alt="" /></td>
+<td align="center" valign="bottom" width="130"><img src="https://github.com/IsabellyStack.png?s=144" width="72" height="72" style="border-radius:50%;object-fit:cover;" alt="Isabelly Gomes" /></td>
+<td rowspan="4" align="center" width="24" valign="middle"><img src="./assets/galaxy-ribbon-v2.svg" width="20" height="140" alt="" /></td>
+<td align="center" valign="bottom" width="130"><img src="https://github.com/juliacastro13.png?s=144" width="72" height="72" style="border-radius:50%;object-fit:cover;" alt="Julia" /></td>
+<td rowspan="4" align="center" width="24" valign="middle"><img src="./assets/galaxy-ribbon-v2.svg" width="20" height="140" alt="" /></td>
+<td align="center" valign="bottom" width="130"><img src="https://github.com/yasmimdomingos-png.png?s=144" width="72" height="72" style="border-radius:50%;object-fit:cover;" alt="Yasmin" /></td>
+</tr>
+<tr>
+<td align="center" valign="top"><b>Giovanna<br/>Sampaio</b></td>
+<td align="center" valign="top"><b>Hadassa<br/>Micaele</b></td>
+<td align="center" valign="top"><b>Isabelly<br/>Gomes</b></td>
+<td align="center" valign="top"><b>Julia</b><br/>&nbsp;</td>
+<td align="center" valign="top"><b>Yasmin</b><br/>&nbsp;</td>
+</tr>
+<tr>
+<td align="center" valign="top"><sub>Design &<br/>Front-end</sub></td>
+<td align="center" valign="top"><sub>Banco de<br/>Dados</sub></td>
+<td align="center" valign="top"><sub>Backend</sub><br/>&nbsp;</td>
+<td align="center" valign="top"><sub>Front-end</sub><br/>&nbsp;</td>
+<td align="center" valign="top"><sub>Backend</sub><br/>&nbsp;</td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="https://github.com/giosampp"><img src="https://img.shields.io/badge/GitHub-1A1730?style=flat-square&logo=github&logoColor=E9E4FF" width="90" alt="GitHub de Giovanna Sampaio" /></a></td>
+<td align="center" valign="top"><a href="https://github.com/hadassamicaele"><img src="https://img.shields.io/badge/GitHub-1A1730?style=flat-square&logo=github&logoColor=E9E4FF" width="90" alt="GitHub de Hadassa Micaele" /></a></td>
+<td align="center" valign="top"><a href="https://github.com/IsabellyStack"><img src="https://img.shields.io/badge/GitHub-1A1730?style=flat-square&logo=github&logoColor=E9E4FF" width="90" alt="GitHub de Isabelly Gomes" /></a></td>
+<td align="center" valign="top"><a href="https://github.com/juliacastro13"><img src="https://img.shields.io/badge/GitHub-1A1730?style=flat-square&logo=github&logoColor=E9E4FF" width="90" alt="GitHub de Julia" /></a></td>
+<td align="center" valign="top"><a href="https://github.com/yasmimdomingos-png"><img src="https://img.shields.io/badge/GitHub-1A1730?style=flat-square&logo=github&logoColor=E9E4FF" width="90" alt="GitHub de Yasmin" /></a></td>
 </tr>
 </table>
 
